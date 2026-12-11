@@ -9,6 +9,7 @@ Static website for **Auorfin**, the parent company of TaxNord, Fixuclean, Auorfi
 
 No build step: open `index.html` in a browser, or host the folder on any static host.
 
-## Before going live
-Replace the placeholder contact details in the `#contact` section of `index.html` (email, phone, address, hours).
-The contact form opens the visitor's email app addressed to the email shown on the page.
+## Contact
+auorfin@gmail.com · +358 44 246 2366 · Satomäentie 1, 01370 Vantaa
+
+The contact form opens the visitor's email app addressed to auorfin@gmail.com.
